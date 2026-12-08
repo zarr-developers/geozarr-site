@@ -17,6 +17,7 @@ export function firstTuesday(year, month) {
 // "YYYY-MM". `hour` is in America/New_York.
 const OVERRIDES = {
   "2026-11": { date: "2026-11-19", hour: 11 },
+  "2026-12": { date: "2026-12-10", hour: 11 },
 };
 
 // The meeting date for the given month (0-indexed; overflow rolls over).
