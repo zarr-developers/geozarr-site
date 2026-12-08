@@ -17,7 +17,16 @@ export function firstTuesday(year, month) {
 // "YYYY-MM". `hour` is in America/New_York.
 const OVERRIDES = {
   "2026-11": { date: "2026-11-19", hour: 11 },
+  "2026-12": { date: "2026-12-10", hour: 11 },
 };
+
+// Last date with a confirmed meeting. The slot for later meetings is not
+// settled, so nextMeeting() returns null after it and the site points people
+// to the calendar instead. Set to null once a recurring slot is confirmed.
+export const CONFIRMED_THROUGH = "2026-12-10";
+
+export const CALENDAR_URL =
+  "https://calendar.google.com/calendar/r?cid=Y19mYjQzMmY1YmQ1N2ZkOTJiMzIwOTJmNTY1YjdiNDlmYmE4YjM1OGI5MWFiMGY4MmI1OGExZThhMmQ3ZDdjODRkQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20";
 
 // The meeting date for the given month (0-indexed; overflow rolls over).
 export function meetingInMonth(year, month) {
@@ -40,11 +49,13 @@ export function meetingTimeLabel(isoDate) {
 }
 
 // Next meeting that is today or in the future. Rolls into the following
-// month once the current month's meeting has passed.
+// month once the current month's meeting has passed. Returns null when that
+// meeting falls after CONFIRMED_THROUGH.
 export function nextMeeting(now) {
   const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   let d = meetingInMonth(now.getFullYear(), now.getMonth());
   if (d < today) d = meetingInMonth(now.getFullYear(), now.getMonth() + 1);
+  if (CONFIRMED_THROUGH && toLocalISODate(d) > CONFIRMED_THROUGH) return null;
   return d;
 }
 
