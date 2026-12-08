@@ -10,9 +10,10 @@ const next = (iso) => {
 assert.equal(next("2026-10-07"), "2026-11-19"); // skips Nov 3, the usual first Tuesday
 assert.equal(next("2026-11-02"), "2026-11-19");
 assert.equal(next("2026-11-19"), "2026-11-19");
-assert.equal(next("2026-11-20"), "2026-12-10"); // skips Dec 1, the usual first Tuesday
+assert.equal(next("2026-11-20"), "2026-12-10"); // first fortnightly Thursday meeting
 assert.equal(next("2026-12-10"), "2026-12-10");
-assert.equal(next("2026-12-11"), null); // no confirmed slot after Dec 10
+assert.equal(next("2026-12-01"), "2026-12-10");
+assert.equal(next("2026-12-11"), null); // nothing listed after Dec 10 yet
 assert.equal(next("2027-01-05"), null);
 assert.equal(next("2026-09-15"), "2026-10-06");
 assert.equal(meetingTimeLabel("2026-11-19"), "11:00 AM ET");
