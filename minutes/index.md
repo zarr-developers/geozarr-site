@@ -4,7 +4,7 @@ description: Public minutes of GeoZarr SWG monthly meetings.
 
 # SWG Meeting Minutes
 
-Public minutes from the GeoZarr Standards Working Group monthly meetings. The SWG meets on the **first Tuesday of each month** at **9:00 AM US Eastern Time** (December 2026 exception: Thursday, December 10 at 11:00 AM ET); see [Get Involved](/get-involved#monthly-meetings) for joining details and the authoritative time-zone converter.
+Public minutes from the GeoZarr Standards Working Group monthly meetings. See [Get Involved](/get-involved#monthly-meetings) for joining details and the calendar of upcoming meetings.
 
 ## 2026
 

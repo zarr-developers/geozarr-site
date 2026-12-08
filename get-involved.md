@@ -37,9 +37,11 @@ Full guide: [CONTRIBUTING.md](https://github.com/zarr-developers/geozarr-spec/bl
 
 ## Monthly Meetings
 
-The SWG meets on the **first Tuesday of each month** at **9:00 AM US Eastern Time** (13:00 UTC during US daylight saving, 14:00 UTC otherwise). The 9:00 AM ET start is fixed year-round; because the UTC and local-time equivalents shift by an hour with daylight saving, the banner's <MeetingTimeLink>time-zone converter</MeetingTimeLink> is the authoritative source. Meetings focus on strategic discussion and topics lacking consensus.
+The SWG meets once a month. Meetings focus on strategic discussion and topics lacking consensus.
 
-**December 2026 exception:** the December meeting is on **Thursday, December 10 at 11:00 AM US Eastern** (16:00 UTC), not the first Tuesday. The recurring time from January 2027 onwards will be announced here once it is confirmed.
+**December 2026:** the meeting is on **Thursday, December 10 at 11:00 AM US Eastern** (16:00 UTC).
+
+**From January 2027:** the meeting time is being confirmed. Subscribe to the calendar below for upcoming meetings.
 
 **Join:** [Google Meet](https://meet.google.com/jth-rstn-fwb) · **Agenda + minutes:** [Google Doc](https://docs.google.com/document/d/1LLbp4HdB6rjanOAlXGf6t-7dMuICBKx4YLvZJyjkfw0/edit) · **Published minutes:** [Meeting Minutes](/minutes/)
 

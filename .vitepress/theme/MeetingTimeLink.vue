@@ -1,12 +1,13 @@
 <script setup>
 import { ref, computed } from "vue";
-import { toLocalISODate, nextMeeting, timezoneLink } from "./meeting.js";
+import { toLocalISODate, nextMeeting, timezoneLink, CALENDAR_URL } from "./meeting.js";
 
 const now = ref(new Date());
 
-const link = computed(() =>
-  timezoneLink(toLocalISODate(nextMeeting(now.value)))
-);
+const link = computed(() => {
+  const next = nextMeeting(now.value);
+  return next ? timezoneLink(toLocalISODate(next)) : CALENDAR_URL;
+});
 </script>
 
 <template>
