@@ -1,5 +1,5 @@
 ---
-description: Contribute to GeoZarr — join the OGC Standards Working Group, attend monthly meetings, or submit pull requests. No OGC membership required.
+description: Contribute to GeoZarr — join the OGC Standards Working Group, attend meetings, or submit pull requests. No OGC membership required.
 ---
 
 # Get Involved
@@ -35,13 +35,13 @@ Full guide: [CONTRIBUTING.md](https://github.com/zarr-developers/geozarr-spec/bl
 | [OGC Agora](https://agora.ogc.org/c/overview-716766/) | OGC community forum |
 | CNG Slack | Quick discussions — [email Max Jones](mailto:max@developmentseed.org) for an invite |
 
-## Monthly Meetings
+## Meetings
 
-The SWG meets once a month. Meetings focus on strategic discussion and topics lacking consensus.
+Through January 2027 the SWG meets **every two weeks on Thursdays at 11:00 AM US Eastern Time** (16:00 UTC), skipping the holidays, while GeoZarr V1 is prepared. Meetings focus on strategic discussion and topics lacking consensus.
 
-**December 2026:** the meeting is on **Thursday, December 10 at 11:00 AM US Eastern** (16:00 UTC).
+**Upcoming meetings:** Thursday, December 10, 2026; Thursday, January 7, 2027; and Thursday, January 21, 2027.
 
-**From January 2027:** the meeting time is being confirmed. Subscribe to the calendar below for upcoming meetings.
+**From February 2027:** meeting times will be set later and added here. Subscribe to the calendar below to get each meeting in your local time.
 
 **Join:** [Google Meet](https://meet.google.com/jth-rstn-fwb) · **Agenda + minutes:** [Google Doc](https://docs.google.com/document/d/1LLbp4HdB6rjanOAlXGf6t-7dMuICBKx4YLvZJyjkfw0/edit) · **Published minutes:** [Meeting Minutes](/minutes/)
 

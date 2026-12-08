@@ -1,10 +1,10 @@
 ---
-description: Public minutes of GeoZarr SWG monthly meetings.
+description: Public minutes of GeoZarr SWG meetings.
 ---
 
 # SWG Meeting Minutes
 
-Public minutes from the GeoZarr Standards Working Group monthly meetings. See [Get Involved](/get-involved#monthly-meetings) for joining details and the calendar of upcoming meetings.
+Public minutes from the GeoZarr Standards Working Group meetings. See [Get Involved](/get-involved#meetings) for joining details and the calendar of upcoming meetings.
 
 ## 2026
 

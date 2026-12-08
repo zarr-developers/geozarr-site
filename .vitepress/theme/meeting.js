@@ -13,17 +13,24 @@ export function firstTuesday(year, month) {
   return new Date(year, month, tue);
 }
 
-// One-off moves away from the first-Tuesday 9:00 AM ET slot, keyed by
-// "YYYY-MM". `hour` is in America/New_York.
+// Until November 2026 the SWG met on the first Tuesday of the month at
+// 9:00 AM ET. One-off moves away from that slot are keyed by "YYYY-MM".
+// `hour` is in America/New_York.
 const OVERRIDES = {
   "2026-11": { date: "2026-11-19", hour: 11 },
-  "2026-12": { date: "2026-12-10", hour: 11 },
 };
 
-// Last date with a confirmed meeting. The slot for later meetings is not
-// settled, so nextMeeting() returns null after it and the site points people
-// to the calendar instead. Set to null once a recurring slot is confirmed.
-export const CONFIRMED_THROUGH = "2026-12-10";
+// From December 2026 through January 2027 the SWG meets fortnightly on
+// Thursdays at 11:00 AM ET, skipping the holidays; times after that are still
+// to be set. Meetings are listed one by one as they are confirmed (oldest
+// first). When no listed meeting is left, nextMeeting() returns null and the
+// site points people to the calendar instead.
+const SCHEDULED_FROM = "2026-12-01";
+const SCHEDULED = [
+  { date: "2026-12-10", hour: 11 },
+  { date: "2027-01-07", hour: 11 },
+  { date: "2027-01-21", hour: 11 },
+];
 
 export const CALENDAR_URL =
   "https://calendar.google.com/calendar/r?cid=Y19mYjQzMmY1YmQ1N2ZkOTJiMzIwOTJmNTY1YjdiNDlmYmE4YjM1OGI5MWFiMGY4MmI1OGExZThhMmQ3ZDdjODRkQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20";
@@ -38,6 +45,8 @@ export function meetingInMonth(year, month) {
 
 // Start hour (ET) of the meeting on the given ISO date.
 export function meetingHour(isoDate) {
+  const scheduled = SCHEDULED.find((m) => m.date === isoDate);
+  if (scheduled) return scheduled.hour;
   const override = isoDate && OVERRIDES[isoDate.slice(0, 7)];
   return override && override.date === isoDate ? override.hour : 9;
 }
@@ -48,15 +57,18 @@ export function meetingTimeLabel(isoDate) {
   return `${h % 12 || 12}:00 ${h < 12 ? "AM" : "PM"} ET`;
 }
 
-// Next meeting that is today or in the future. Rolls into the following
-// month once the current month's meeting has passed. Returns null when that
-// meeting falls after CONFIRMED_THROUGH.
+// Next meeting that is today or in the future. Before SCHEDULED_FROM this is
+// the monthly meeting, rolling into the following month once the current
+// month's meeting has passed. From then on it is the next listed meeting, or
+// null when none is listed.
 export function nextMeeting(now) {
   const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   let d = meetingInMonth(now.getFullYear(), now.getMonth());
   if (d < today) d = meetingInMonth(now.getFullYear(), now.getMonth() + 1);
-  if (CONFIRMED_THROUGH && toLocalISODate(d) > CONFIRMED_THROUGH) return null;
-  return d;
+  if (toLocalISODate(d) < SCHEDULED_FROM) return d;
+  const todayISO = toLocalISODate(today);
+  const upcoming = SCHEDULED.find((m) => m.date >= todayISO);
+  return upcoming ? new Date(upcoming.date + "T00:00:00") : null;
 }
 
 // Builds the timeanddate.com converter URL anchored to the meeting hour in

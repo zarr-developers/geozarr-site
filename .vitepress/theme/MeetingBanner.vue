@@ -98,7 +98,7 @@ function meetingDate(now) {
   <div v-if="(date || subscribeOnly) && !dismissed" ref="bannerRef" class="meeting-banner">
     <div v-if="date" class="meeting-banner-content">
       <span class="meeting-banner-text">
-        <strong>{{ label }}:</strong> GeoZarr SWG Monthly Meeting — {{ formattedDate }} at
+        <strong>{{ label }}:</strong> GeoZarr SWG Meeting — {{ formattedDate }} at
         <a
           :href="timezoneLinkHref"
           target="_blank"
@@ -111,7 +111,7 @@ function meetingDate(now) {
     </div>
     <div v-else class="meeting-banner-content">
       <span class="meeting-banner-text">
-        <strong>GeoZarr SWG Monthly Meeting:</strong> subscribe to the calendar for upcoming meeting dates
+        <strong>GeoZarr SWG Meetings:</strong> subscribe to the calendar for upcoming meeting dates
       </span>
       <a class="meeting-banner-link" :href="CALENDAR_URL" target="_blank" rel="noopener">Subscribe to the calendar</a>
       <button class="meeting-banner-close" @click="dismiss" aria-label="Dismiss banner">&times;</button>
