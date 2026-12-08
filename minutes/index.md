@@ -10,6 +10,7 @@ Public minutes from the GeoZarr Standards Working Group meetings. See [Get Invol
 
 | Date | Summary |
 |------|---------|
+| [19 November 2026](/minutes/2026-11-19) | Re-charter vote status, CF developments, V1 submission plan with an SWG vote from 12 to 26 January 2027, open convention issues, fortnightly meetings |
 | [6 October 2026](/minutes/2026-10-06) | CF community workshop report, EOPF outputs GeoZarr-compliant, proposal to proceed with V1 of proj, spatial and multiscales with an SWG vote targeted for December, charter to be finalized first |
 | [1 September 2026](/minutes/2026-09-01) | Proposal to release 1.0 on the current conventions with explicit coordinates as 1.1, working-session findings, member updates, recharter vote to be called |
 | [4 August 2026](/minutes/2026-08-04) | Revised charter review: capabilities table retained with prior art consolidated in, V1 targets under Initial Deliverables, OMS as related art with a follow-up call; rioxarray 0.23 GeoZarr write support |
