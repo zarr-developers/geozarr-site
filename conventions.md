@@ -10,7 +10,7 @@ GeoZarr is a set of composable [Zarr conventions](https://github.com/zarr-conven
 
 | Convention | Namespace | UUID | Purpose |
 |------------|-----------|------|---------|
-| [proj](https://github.com/zarr-conventions/proj) | `proj:` | `f17cb550-5864-4468-aeb7-f3180cfb622f` | CRS information via EPSG codes, WKT2, or PROJJSON |
+| [proj](https://github.com/zarr-conventions/proj) | `proj:` | `f17cb550-5864-4468-aeb7-f3180cfb622f` | CRS identification via EPSG codes, WKT2, or PROJJSON |
 | [spatial](https://github.com/zarr-conventions/spatial) | `spatial:` | `689b58e2-cf7b-45e0-9fff-9cfc0883d6b4` | Affine transforms between array indices and coordinates |
 | [multiscales](https://github.com/zarr-conventions/multiscales) | `multiscales` | `d35379db-88df-4056-af3a-620245f8e347` | Pyramid structures and resolution levels |
 
@@ -26,8 +26,8 @@ Each convention is registered via the `zarr_conventions` metadata array in a Zar
 
 A single Zarr group can use multiple conventions simultaneously. For example, a geospatial dataset typically combines all three:
 
-- **proj** to specify the CRS (e.g., EPSG:4326)
-- **spatial** to define the affine transform from pixel to geographic coordinates
+- **proj** to identify the CRS (e.g., EPSG:4326)
+- **spatial** to define the affine transform from pixel to planar coordinates, either geographic or projected
 - **multiscales** to describe a resolution pyramid
 
 The `proj` and `spatial` conventions also support **inheritance** — metadata set at the group level is inherited by direct child arrays, with array-level attributes taking precedence.
@@ -49,4 +49,4 @@ Conventions advance through maturity levels based on the number of independent i
 | Candidate | 3 | Mostly stable — breaking changes require new version |
 | Stable | 6 | Completely stable — review process required |
 
-All three core GeoZarr conventions are currently at **Proposal** maturity and targeting **Candidate** (3+ implementations) for V1.
+All three core GeoZarr conventions are currently at **Pilot** maturity and targeting **Candidate** (3+ implementations) for V1.
