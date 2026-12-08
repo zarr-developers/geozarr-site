@@ -27,6 +27,8 @@ const OVERRIDES = {
 const SCHEDULED_FROM = "2026-12-01";
 const SCHEDULED = [
   { date: "2026-12-10", hour: 11 },
+  { date: "2027-01-07", hour: 11 },
+  { date: "2027-01-21", hour: 11 },
 ];
 
 export const CALENDAR_URL =
