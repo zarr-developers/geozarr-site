@@ -1,6 +1,6 @@
 <script setup>
 import { ref, computed, onMounted, onUnmounted, watch, nextTick } from "vue";
-import { toLocalISODate, nextMeeting, timezoneLink, meetingTimeLabel } from "./meeting.js";
+import { toLocalISODate, nextMeeting, timezoneLink, meetingTimeLabel, CALENDAR_URL } from "./meeting.js";
 
 const now = ref(new Date());
 const dismissed = ref(false);
@@ -20,7 +20,7 @@ function clearHeight() {
 
 onMounted(() => {
   dismissed.value =
-    sessionStorage.getItem("meeting-banner-dismissed") === date.value;
+    sessionStorage.getItem("meeting-banner-dismissed") === dismissKey.value;
   nextTick(updateHeight);
   window.addEventListener("resize", updateHeight);
 });
@@ -38,6 +38,11 @@ const date = computed(() => {
   const d = meetingDate(now.value);
   return d ? toLocalISODate(d) : null;
 });
+
+// True when no upcoming meeting has a confirmed date: the banner then asks
+// people to subscribe to the calendar instead of announcing a date.
+const subscribeOnly = computed(() => nextMeeting(now.value) === null);
+const dismissKey = computed(() => date.value || "subscribe");
 
 const daysUntil = computed(() => {
   if (!date.value) return null;
@@ -69,7 +74,7 @@ const timeLabel = computed(() => meetingTimeLabel(date.value));
 
 function dismiss() {
   dismissed.value = true;
-  sessionStorage.setItem("meeting-banner-dismissed", date.value);
+  sessionStorage.setItem("meeting-banner-dismissed", dismissKey.value);
 }
 
 /**
@@ -78,6 +83,7 @@ function dismiss() {
  */
 function meetingDate(now) {
   const meetingDay = nextMeeting(now);
+  if (!meetingDay) return null;
   const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   const diffDays = (meetingDay - today) / 86400000;
 
@@ -89,10 +95,10 @@ function meetingDate(now) {
 </script>
 
 <template>
-  <div v-if="date && !dismissed" ref="bannerRef" class="meeting-banner">
-    <div class="meeting-banner-content">
+  <div v-if="(date || subscribeOnly) && !dismissed" ref="bannerRef" class="meeting-banner">
+    <div v-if="date" class="meeting-banner-content">
       <span class="meeting-banner-text">
-        <strong>{{ label }}:</strong> GeoZarr SWG Monthly Meeting — {{ formattedDate }} at
+        <strong>{{ label }}:</strong> GeoZarr SWG Meeting — {{ formattedDate }} at
         <a
           :href="timezoneLinkHref"
           target="_blank"
@@ -100,7 +106,14 @@ function meetingDate(now) {
         >{{ timeLabel }}</a>
       </span>
       <a class="meeting-banner-link" href="https://docs.google.com/document/d/1LLbp4HdB6rjanOAlXGf6t-7dMuICBKx4YLvZJyjkfw0/edit" target="_blank" rel="noopener">Meeting details + agenda</a>
-      <a class="meeting-banner-link" href="https://calendar.google.com/calendar/r?cid=Y19mYjQzMmY1YmQ1N2ZkOTJiMzIwOTJmNTY1YjdiNDlmYmE4YjM1OGI5MWFiMGY4MmI1OGExZThhMmQ3ZDdjODRkQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20" target="_blank" rel="noopener">Add to calendar</a>
+      <a class="meeting-banner-link" :href="CALENDAR_URL" target="_blank" rel="noopener">Add to calendar</a>
+      <button class="meeting-banner-close" @click="dismiss" aria-label="Dismiss banner">&times;</button>
+    </div>
+    <div v-else class="meeting-banner-content">
+      <span class="meeting-banner-text">
+        <strong>GeoZarr SWG Meetings:</strong> subscribe to the calendar for upcoming meeting dates
+      </span>
+      <a class="meeting-banner-link" :href="CALENDAR_URL" target="_blank" rel="noopener">Subscribe to the calendar</a>
       <button class="meeting-banner-close" @click="dismiss" aria-label="Dismiss banner">&times;</button>
     </div>
   </div>
