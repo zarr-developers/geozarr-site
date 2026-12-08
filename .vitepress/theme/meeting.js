@@ -20,10 +20,11 @@ const OVERRIDES = {
   "2026-11": { date: "2026-11-19", hour: 11 },
 };
 
-// From December 2026 the SWG meets fortnightly on Thursdays at 11:00 AM ET,
-// skipping holidays, so meetings are listed one by one as they are confirmed
-// (oldest first). When no listed meeting is left, nextMeeting() returns null
-// and the site points people to the calendar instead.
+// From December 2026 through January 2027 the SWG meets fortnightly on
+// Thursdays at 11:00 AM ET, skipping the holidays; times after that are still
+// to be set. Meetings are listed one by one as they are confirmed (oldest
+// first). When no listed meeting is left, nextMeeting() returns null and the
+// site points people to the calendar instead.
 const SCHEDULED_FROM = "2026-12-01";
 const SCHEDULED = [
   { date: "2026-12-10", hour: 11 },

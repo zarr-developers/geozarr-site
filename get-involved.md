@@ -37,9 +37,11 @@ Full guide: [CONTRIBUTING.md](https://github.com/zarr-developers/geozarr-spec/bl
 
 ## Meetings
 
-From December 2026 the SWG meets **every two weeks on Thursdays at 11:00 AM US Eastern Time** (16:00 UTC while the US is on standard time), skipping holidays. The group is trying this schedule while GeoZarr V1 is prepared and will adjust it if needed. Meetings focus on strategic discussion and topics lacking consensus.
+Through January 2027 the SWG meets **every two weeks on Thursdays at 11:00 AM US Eastern Time** (16:00 UTC), skipping the holidays, while GeoZarr V1 is prepared. Meetings focus on strategic discussion and topics lacking consensus.
 
-**Upcoming meetings:** Thursday, December 10, 2026; Thursday, January 7, 2027; and Thursday, January 21, 2027. Later dates will be added once they are set; subscribe to the calendar below to get each meeting in your local time.
+**Upcoming meetings:** Thursday, December 10, 2026; Thursday, January 7, 2027; and Thursday, January 21, 2027.
+
+**From February 2027:** meeting times will be set later and added here. Subscribe to the calendar below to get each meeting in your local time.
 
 **Join:** [Google Meet](https://meet.google.com/jth-rstn-fwb) · **Agenda + minutes:** [Google Doc](https://docs.google.com/document/d/1LLbp4HdB6rjanOAlXGf6t-7dMuICBKx4YLvZJyjkfw0/edit) · **Published minutes:** [Meeting Minutes](/minutes/)
 
