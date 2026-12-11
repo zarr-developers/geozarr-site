@@ -60,8 +60,16 @@ export default defineConfig({
             link: "https://github.com/zarr-conventions/",
           },
           {
-            text: "OGC SWG Charter",
-            link: "https://github.com/zarr-developers/geozarr-spec/blob/main/CHARTER.adoc",
+            text: "SWG Charter (2023, in force)",
+            link: "https://github.com/zarr-developers/geozarr-spec/blob/main/geozarr_swg_charter_2023.adoc",
+          },
+          {
+            text: "Revised SWG Charter (2026, awaiting OGC approval)",
+            link: "https://github.com/zarr-developers/geozarr-spec/blob/main/geozarr_swg_charter_2026.md",
+          },
+          {
+            text: "Governance, presentations and articles",
+            link: "/resources",
           },
         ],
       },

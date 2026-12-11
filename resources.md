@@ -6,8 +6,16 @@ description: GeoZarr SWG governance documents, presentations, articles, and vide
 
 ## Governance
 
-- [GeoZarr SWG charter (OGC 23-046, approved December 2023)](https://github.com/zarr-developers/geozarr-spec/blob/main/CHARTER.adoc) — the charter currently in force
-- [Revised charter draft (under review)](https://github.com/zarr-developers/geozarr-spec/blob/revised_charter/geozarr_swg_charter.md) — the re-charter proposed in [geozarr-spec#145](https://github.com/zarr-developers/geozarr-spec/pull/145). Comment on the pull request or email the chair
+### SWG charter
+
+The GeoZarr SWG has two charter documents while the re-charter is completed. The 2023 charter stays in force until the OGC Technical Committee approves the revised one.
+
+| Charter | OGC document | Status |
+|---|---|---|
+| [2023 charter](https://github.com/zarr-developers/geozarr-spec/blob/main/geozarr_swg_charter_2023.adoc) | 23-046 | **In force.** Approved by the OGC in December 2023 |
+| [2026 revised charter](https://github.com/zarr-developers/geozarr-spec/blob/main/geozarr_swg_charter_2026.md) | 23-046r1 | **Not yet in force.** Approved by the SWG by unanimous consent on 24 November 2026; awaiting approval by the OGC Technical Committee, expected in Q1 2027 |
+
+The review history and the vote record for the revised charter are in [geozarr-spec#145](https://github.com/zarr-developers/geozarr-spec/pull/145).
 
 ## Presentations
 
