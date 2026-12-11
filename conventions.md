@@ -27,7 +27,7 @@ Each convention is registered via the `zarr_conventions` metadata array in a Zar
 A single Zarr group can use multiple conventions simultaneously. For example, a geospatial dataset typically combines all three:
 
 - **proj** to identify the CRS (e.g., EPSG:4326)
-- **spatial** to define the affine transform from pixel to planar coordinates, either geographic or projected
+- **spatial** to define the mapping from array index space to coordinate space, either geographic or projected
 - **multiscales** to describe a resolution pyramid
 
 The `proj` and `spatial` conventions also support **inheritance** — metadata set at the group level is inherited by direct child arrays, with array-level attributes taking precedence.
