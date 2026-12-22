@@ -44,7 +44,18 @@ All content complete and ready for formal review. After the freeze only editoria
 - At least 3 implementations documented for each convention
 - A decision on every open issue: resolved, or deferred to a later version
 
-## Milestone 2: SWG Vote
+## Milestone 2: Review and Pre-Vote Edits
+
+**Target:** 22 December 2026 – 12 January 2027
+
+The frozen text is open for comments and objections until 5 January. The SWG decides on them at its 7 January meeting, and the agreed changes are made before the vote opens on 12 January.
+
+**Exit Criteria:**
+
+- Comments and objections raised by 5 January decided at the 7 January meeting: resolved, declined, or deferred to a later version
+- Agreed changes merged by 12 January
+
+## Milestone 3: SWG Vote
 
 **Target:** 12 – 26 January 2027
 
@@ -58,7 +69,7 @@ The SWG votes by email to release the candidate standard for review by the OGC A
 
 OGC members who wish to vote need to opt in to the SWG on [Agora](https://agora.ogc.org/c/discover-swgs/geozarr-swg) and ask for voting status. A 30-day waiting period applies, so members who had not opted in by 13 December may not be eligible for this vote. See [Get Involved](/get-involved).
 
-## Milestone 3: OGC Review and Public Comment
+## Milestone 4: OGC Review and Public Comment
 
 **Target:** February – March 2027 (estimate)
 
@@ -69,7 +80,7 @@ OGC staff take the document to the Architecture Board and the Naming Authority, 
 - Architecture Board and Naming Authority review complete
 - 30-day public comment period completed
 
-## Milestone 4: Adoption
+## Milestone 5: Adoption
 
 **Target:** Summer 2027 at the earliest
 
