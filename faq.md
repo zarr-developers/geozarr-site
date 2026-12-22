@@ -6,7 +6,7 @@ description: Frequently asked questions about GeoZarr — what it is, how conven
 
 ### What is GeoZarr?
 
-GeoZarr is a collection of modular, composable [Zarr conventions](https://github.com/zarr-conventions/.github/blob/main/profile/README.md) for storing and accessing multidimensional georeferenced grids. It is being developed as an [OGC Standard](https://www.ogc.org/announcement/ogc-forms-new-geozarr-standards-working-group-to-establish-a-zarr-encoding-for-geospatial-data/) targeting OGC Architecture Board review by summer 2026. See the [roadmap](/roadmap) for current status.
+GeoZarr is a collection of modular, composable [Zarr conventions](https://github.com/zarr-conventions/.github/blob/main/profile/README.md) for storing and accessing multidimensional georeferenced grids. It is being developed as an [OGC Standard](https://www.ogc.org/announcement/ogc-forms-new-geozarr-standards-working-group-to-establish-a-zarr-encoding-for-geospatial-data/) with an SWG vote in January 2027 to release V1 for OGC Architecture Board review and public comment. See the [roadmap](/roadmap) for current status.
 
 ### How do GeoZarr conventions work?
 

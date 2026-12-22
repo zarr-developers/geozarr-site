@@ -52,9 +52,14 @@ export default {
       });
     }
 
-    // Sort milestones by number, issues by number within each
+    // Sort milestones by due date (those without one last, then by number),
+    // issues by number within each
     const milestones = [...milestoneMap.values()]
-      .sort((a, b) => a.number - b.number)
+      .sort((a, b) => {
+        const da = a.dueOn ? Date.parse(a.dueOn) : Infinity;
+        const db = b.dueOn ? Date.parse(b.dueOn) : Infinity;
+        return da - db || a.number - b.number;
+      })
       .map((ms) => ({
         ...ms,
         issues: ms.issues.sort((a, b) => a.number - b.number),

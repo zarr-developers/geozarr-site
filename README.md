@@ -10,7 +10,7 @@ Built with [VitePress](https://vitepress.dev/).
 |------|------|-------------|
 | Home | `index.md` | Landing page with project overview and feature highlights |
 | Conventions | `conventions.md` | Core conventions (proj, spatial, multiscales) with maturity levels |
-| Roadmap | `roadmap.md` | V1 release milestones targeting OGC standardization |
+| Roadmap | `roadmap.md` | V1 timeline and milestones towards an OGC Standard |
 | Implementations | `implementations.md` | Matrix of libraries and tools with feature support |
 | Get Involved | `get-involved.md` | Community links, meeting schedule, and contribution guide |
 
