@@ -30,7 +30,7 @@ features:
     details: Uses the Zarr Conventions Framework — UUID-identified, JSON Schema-validated, with a clear maturity path from Proposal to Stable.
   - icon: "\U0001F3DB"
     title: OGC Standards Track
-    details: Developed by the OGC GeoZarr Standards Working Group, targeting Architecture Board review by summer 2026.
+    details: Developed by the OGC GeoZarr Standards Working Group, with an SWG vote on V1 in January 2027.
   - icon: "\U0001F30D"
     title: Geospatial CRS (proj)
     details: Encode coordinate reference systems via EPSG codes, WKT2, or PROJJSON using the <code>proj:</code> namespace.
